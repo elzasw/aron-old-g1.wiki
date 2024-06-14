@@ -2,7 +2,7 @@ ArchivOnline (ARON) je otevřená aplikace sloužící k **publikaci archivního
 
 Aplikace je vyvíjena s cílem umožnit publikaci dat ze systému [ELZA](https://github.com/elzasw/elza/wiki), používaného v archivech pro tvorbu archivního popisu, a ze systému PEvA pro celostátní evidenci archiválií, provozovaného Ministerstvem vnitra.
 
-Zveřejnění kódu aplikace ARON a jeho další vývoj je upraven společným memorandem mezi Odborem archivní správy a spisové služby Ministerstva vnitra a společností LightComp v.o.s. Cílem je poskytnutí aplikace všem zájemcům – archivům a dalším paměťovým institucím.
+Zveřejnění kódu aplikace ARON a jeho další údržba a vývoj je upraven společným memorandem mezi [Odborem archivní správy a spisové služby Ministerstva vnitra](https://www.mvcr.cz/archivnictvi-a-spisova-sluzba.aspx) a společností [LightComp v.o.s.](https://www.lightcomp.cz/). Cílem je **poskytnutí aplikace všem zájemcům** – archivům a dalším paměťovým institucím.
 
 [Memorandum o spolupráci za účelem vývoje, rozvoje, údržby a zveřejnění aplikace Aron](https://lightcomp.sharepoint.com/:b:/s/LightComp/EVqVU3ETAvtCmR02Tu-14BgBjCkeLn2E8u9PzKA-Litw_Q?e=HSD3OP)
 
