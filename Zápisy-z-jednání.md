@@ -1,6 +1,8 @@
-# 2024
+Jednání komunity ARON se účastní zástupci Odboru archivní správy a spisové služby Ministerstva vnitra, a dále zástupci jednotlivých archivů.
 
-**Příští jednání 14. 6. 2024 9:00 Teams**
+**Příští jednání: 14. 6. 2024 9:00 Teams**
+
+# 2024
 
  - [14. 6. 2024 Koordinační schůzka](https://lightcomp.sharepoint.com/:w:/s/LightComp/ETjaIcrXbT1Ci4w765s04vcB22Fc0n4u4cKrnpo4CbUHKg?e=KVqQxn)
  - [31. 5. 2024 Technická schůzka](https://lightcomp.sharepoint.com/:w:/s/LightComp/EeK31DnKFnJEgnY2Un37G0wBtY_MVqtx-F7b4QTfGHBhxg?e=ubsnUO)
