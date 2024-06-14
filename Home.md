@@ -1,4 +1,4 @@
-ArchivOnline (ARON) je otevřená aplikace sloužící k **publikaci archivního popisu**, včetně zobrazení digitálních archivních objektů (digitalizátů archiválií).
+ArchivOnline (ARON) je aplikace s otevřeným zdrojovým kódem (open source software) sloužící k **publikaci archivního popisu**, včetně zobrazení digitálních archivních objektů (digitalizátů archiválií).
 
 Aplikace je vyvíjena s cílem umožnit publikaci dat ze systému [ELZA](https://github.com/elzasw/elza/wiki), používaného v archivech pro tvorbu archivního popisu, a z celostátního systému [PEvA](https://www.mvcr.cz/clanek/provoz-informacniho-systemu-evidence-narodniho-archivniho-dedictvi-na-narodnim-portalu.aspx) pro evidenci archiválií, provozovaného Ministerstvem vnitra.
 
