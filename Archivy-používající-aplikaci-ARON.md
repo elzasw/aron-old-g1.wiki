@@ -4,3 +4,8 @@ Archivy, kde je aplikace ARON nasazena **v produkčním prostředí**:
  - [Státní oblastní archiv v Hradci Králové](https://aron.vychodoceskearchivy.cz/)
  - [Moravský zemský archiv v Brně](https://www.mza.cz/aron/)
  - [Literární archiv Památníku národního písemnictví](https://pruvodce.pamatnik-np.cz/fund)
+
+Archivy, kde aktuálně probíhá **příprava nasazení** aplikace ARON:
+
+ - Státní oblastní archiv v Plzni
+ - Státní oblastní archiv v Praze
