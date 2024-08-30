@@ -9,4 +9,4 @@ Jednání komunity ARON se účastní zástupci [Odboru archivní správy a spis
  - [31. 5. 2024 Technická schůzka](https://lightcomp.sharepoint.com/:w:/s/LightComp/EeK31DnKFnJEgnY2Un37G0wBtY_MVqtx-F7b4QTfGHBhxg?e=ubsnUO)
  - [14. 6. 2024 Koordinační schůzka](https://lightcomp.sharepoint.com/:w:/s/LightComp/ETjaIcrXbT1Ci4w765s04vcB22Fc0n4u4cKrnpo4CbUHKg?e=KVqQxn)
  - [19. 7. 2024 Technická schůzka](https://lightcomp.sharepoint.com/:w:/s/LightComp/EURudj2NCOBIlU3Kr0k2N4wB5_HxrFCZ-PUfdRqDykjKlw?e=KtxgiX)
- - [30. 8. 2024](https://lightcomp.sharepoint.com/:w:/s/LightComp/Edq3jz_oh1dJgNAm-R-8k1QB1mETMUXr78bEG3_CgUToLw?e=McSWbq)
+ - [30. 8. 2024 Technická schůzka](https://lightcomp.sharepoint.com/:w:/s/LightComp/Edq3jz_oh1dJgNAm-R-8k1QB1mETMUXr78bEG3_CgUToLw?e=McSWbq)
