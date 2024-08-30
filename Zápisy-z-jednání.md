@@ -1,6 +1,6 @@
 Jednání komunity ARON se účastní zástupci [Odboru archivní správy a spisové služby Ministerstva vnitra](https://www.mvcr.cz/archivnictvi-a-spisova-sluzba.aspx), a dále zástupci jednotlivých [archivů](https://github.com/elzasw/aron/wiki/Archivy-pou%C5%BE%C3%ADvaj%C3%ADc%C3%AD-aplikaci-ARON).
 
-**Příští jednání: 30. 8. 2024 9:00 Teams**
+**Příští jednání: 18. 10. 2024 9:00 Teams**
 
 # 2024
 
@@ -9,3 +9,4 @@ Jednání komunity ARON se účastní zástupci [Odboru archivní správy a spis
  - [31. 5. 2024 Technická schůzka](https://lightcomp.sharepoint.com/:w:/s/LightComp/EeK31DnKFnJEgnY2Un37G0wBtY_MVqtx-F7b4QTfGHBhxg?e=ubsnUO)
  - [14. 6. 2024 Koordinační schůzka](https://lightcomp.sharepoint.com/:w:/s/LightComp/ETjaIcrXbT1Ci4w765s04vcB22Fc0n4u4cKrnpo4CbUHKg?e=KVqQxn)
  - [19. 7. 2024 Technická schůzka](https://lightcomp.sharepoint.com/:w:/s/LightComp/EURudj2NCOBIlU3Kr0k2N4wB5_HxrFCZ-PUfdRqDykjKlw?e=KtxgiX)
+ - [30. 8. 2024](https://lightcomp.sharepoint.com/:w:/s/LightComp/Edq3jz_oh1dJgNAm-R-8k1QB1mETMUXr78bEG3_CgUToLw?e=McSWbq)
