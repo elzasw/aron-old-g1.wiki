@@ -8,6 +8,7 @@ Jednání komunity ARON se účastní zástupci [Odboru archivní správy a spis
  - [17. 1. 2025](https://lightcomp.sharepoint.com/:w:/s/Aron/EQUTuxXBJohIgK2Hte16M5EBrMGfoxMbHN7R_7PZyaQ5Lg?e=N0BZ4l)
  - [21. 2. 2025](https://lightcomp.sharepoint.com/:w:/s/Aron/EV8OCvnD8O5HgKRhdtdlV9EBLeBtTVE2BF_lMmSJgF2VJQ?e=bX3rq3)
  - [21. 3. 2025](https://lightcomp.sharepoint.com/:w:/s/Aron/Ebi7qDywbINNopzTt4Ps7skBXORyzFIRwmUECgbMVnimkQ?e=dPJeZc)
+ - [25. 4. 2025](https://lightcomp.sharepoint.com/:w:/s/Aron/ESxJqQB-5IJLk41pARCy2jMBzA7PpSwVXeegL-nkjzphlA?e=GntWEa)
 
 # 2024
  - [1. 3. 2024 Úvodní schůzka](https://lightcomp.sharepoint.com/:w:/s/LightComp/EamQ_lNT43lNndkWNkHpohsBZydEegbKcIr5i58kzr2oGw?e=sAl9kn)
