@@ -2,7 +2,7 @@ Jednání komunity ARON se účastní zástupci [Odboru archivní správy a spis
 
 **Příští jednání: 18. 7. 2025 9:00 Teams**
 
-[Připojit se k online schůzce](https://teams.microsoft.com/l/meetup-join/19%3ameeting_Y2M4OTcyYjgtMmU5YS00ZDIxLTg4MDQtMjNlYjdiMjAxMjE1%40thread.v2/0?context=%7b%22Tid%22%3a%22aa0f1286-3859-436e-9606-75314f92709b%22%2c%22Oid%22%3a%22de7e7116-f336-4797-bd14-9ae3c736d13d%22%7d)
+[Připojit se k online schůzce](https://teams.microsoft.com/l/meetup-join/19%3ameeting_OGEwYmI4ZWQtMmZjMS00N2U1LTg0NDUtZjQ0N2JiZTYyMGU4%40thread.v2/0?context=%7b%22Tid%22%3a%22aa0f1286-3859-436e-9606-75314f92709b%22%2c%22Oid%22%3a%22de7e7116-f336-4797-bd14-9ae3c736d13d%22%7d)
 
 # 2025
  - [17. 1. 2025](https://lightcomp.sharepoint.com/:w:/s/Aron/EQUTuxXBJohIgK2Hte16M5EBrMGfoxMbHN7R_7PZyaQ5Lg?e=N0BZ4l)
