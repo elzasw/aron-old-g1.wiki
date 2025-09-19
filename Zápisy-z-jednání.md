@@ -1,8 +1,8 @@
 Jednání komunity ARON se účastní zástupci [Odboru archivní správy a spisové služby Ministerstva vnitra](https://www.mvcr.cz/archivnictvi-a-spisova-sluzba.aspx), a dále zástupci jednotlivých [archivů](https://github.com/elzasw/aron/wiki/Archivy-pou%C5%BE%C3%ADvaj%C3%ADc%C3%AD-aplikaci-ARON).
 
-**Příští jednání: 19. 9. 2025 9:00 Teams**
+**Příští jednání: 17. 10. 2025 9:00 Teams**
 
-[Připojit se k online schůzce](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NDM0OWU4MzktYWFjYS00OWE3LTk5ZjgtZDI2OTcyZjY2ODEz%40thread.v2/0?context=%7b%22Tid%22%3a%22aa0f1286-3859-436e-9606-75314f92709b%22%2c%22Oid%22%3a%22de7e7116-f336-4797-bd14-9ae3c736d13d%22%7d)
+[Připojit se k online schůzce](https://teams.microsoft.com/l/meetup-join/19%3ameeting_OTNkOTc3NjctZWE5MC00NTA2LWEyM2EtNGExZDE5NDllMzQy%40thread.v2/0?context=%7b%22Tid%22%3a%22aa0f1286-3859-436e-9606-75314f92709b%22%2c%22Oid%22%3a%22de7e7116-f336-4797-bd14-9ae3c736d13d%22%7d)
 
 # 2025
  - [17. 1. 2025](https://lightcomp.sharepoint.com/:w:/s/Aron/EQUTuxXBJohIgK2Hte16M5EBrMGfoxMbHN7R_7PZyaQ5Lg?e=N0BZ4l)
@@ -13,6 +13,7 @@ Jednání komunity ARON se účastní zástupci [Odboru archivní správy a spis
  - [20. 6. 2025](https://lightcomp.sharepoint.com/:w:/s/Aron/EWqULjCiSj9FsfJC1XvORTsBzPXJA7oiyKF6tZfNZiplAw?e=o47eXV)
  - [18. 7. 2025](https://lightcomp.sharepoint.com/:w:/s/Aron/EaYmxU4jGupGugAVxUXLl70BJ-bTPZ3yLbCSN9SiutoLGw?e=1pzjId)
  - [15. 8. 2025](https://lightcomp.sharepoint.com/:w:/s/Aron/EXPNZPq8W7VFj95ZZBdmTxkBkyrUnKn1cJyM8CGqwWPjlw?e=TYMD6t)
+ - [19. 9. 2025](https://lightcomp.sharepoint.com/:w:/s/Aron/EUID8xJHN-FAnGWfiaAcoHsBjTf78hORrK6lvtrJao7h9g?e=dO5nBH)
 
 # 2024
  - [1. 3. 2024 Úvodní schůzka](https://lightcomp.sharepoint.com/:w:/s/LightComp/EamQ_lNT43lNndkWNkHpohsBZydEegbKcIr5i58kzr2oGw?e=sAl9kn)
