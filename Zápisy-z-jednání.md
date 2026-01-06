@@ -2,7 +2,7 @@ Jednání komunity ARON se účastní zástupci [Odboru archivní správy a spis
 
 **Příští jednání: 16. 1. 2026 9:00 Teams**
 
-[Připojit se k online schůzce](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MDFhNmIwYjUtZjM4MC00ZTI5LTkxMTktOGE0ODMwMGNiMzU4%40thread.v2/0?context=%7b%22Tid%22%3a%22aa0f1286-3859-436e-9606-75314f92709b%22%2c%22Oid%22%3a%22de7e7116-f336-4797-bd14-9ae3c736d13d%22%7d)
+[Připojit se k online schůzce](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YTRhMzE4ZjgtYjAwZC00YjYxLWI1NjUtMjc2OGY0Y2VlNzIy%40thread.v2/0?context=%7b%22Tid%22%3a%22aa0f1286-3859-436e-9606-75314f92709b%22%2c%22Oid%22%3a%22de7e7116-f336-4797-bd14-9ae3c736d13d%22%7d)
 
 # 2025
  - [17. 1. 2025](https://lightcomp.sharepoint.com/:w:/s/Aron/EQUTuxXBJohIgK2Hte16M5EBrMGfoxMbHN7R_7PZyaQ5Lg?e=N0BZ4l)
@@ -16,6 +16,7 @@ Jednání komunity ARON se účastní zástupci [Odboru archivní správy a spis
  - [19. 9. 2025](https://lightcomp.sharepoint.com/:w:/s/Aron/EUID8xJHN-FAnGWfiaAcoHsBjTf78hORrK6lvtrJao7h9g?e=dO5nBH)
  - [17. 10. 2025](https://lightcomp.sharepoint.com/:w:/s/Aron/ERkHTuklNfRNooe1GrgcxBYBGuH6FkOJcTpr70AGbTME_g?e=keL1uh)
  - [21. 11. 2025](https://lightcomp.sharepoint.com/:w:/s/Aron/IQDjuygTw1f2SKF5MSJ4NUXGAdHw_rmp76r7QLaAVrnWou8?e=l8sOYr)
+ - [19. 12. 2025](https://lightcomp.sharepoint.com/:w:/s/Aron/IQCML9qJwogZTK1-eTqDg8wyAfvB1sPsRdHmOe7LJKCqO5o?e=8QjSrL)
 
 # 2024
  - [1. 3. 2024 Úvodní schůzka](https://lightcomp.sharepoint.com/:w:/s/LightComp/EamQ_lNT43lNndkWNkHpohsBZydEegbKcIr5i58kzr2oGw?e=sAl9kn)
