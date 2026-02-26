@@ -2,7 +2,7 @@ Jednání komunity ARON se účastní zástupci [Odboru archivní správy a spis
 
 **Příští jednání: 20. 3. 2026 9:00 Teams**
 
-[Připojit se k online schůzce](https://teams.microsoft.com/meet/38543307089284?p=NhWQgAkaI9XppwihFa)
+[Připojit se k online schůzce](https://teams.microsoft.com/meet/37393127599285?p=SiVSkMw2QLHQxZSWNr)
 
 # 2026
  - [16. 1. 2026](https://lightcomp.sharepoint.com/:w:/s/Aron/IQBceUxHsg5GSK1j-KRdYC00AUl8baaT4MJoX985_82DYBY?e=lkF4lX)
