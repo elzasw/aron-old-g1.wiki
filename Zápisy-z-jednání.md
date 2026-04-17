@@ -5,7 +5,7 @@ Jednání komunity ARON se účastní zástupci [Odboru archivní správy a spis
 [Připojit se k online schůzce](https://teams.microsoft.com/meet/34782264820288?p=CUaPmoFMu4BgLlEWkU)
 
 # 2026
- - [16. 1. 2026](https://lightcomp.sharepoint.com/:w:/s/Aron/IQAFE7sVwSaISICth7XtejORAazBn6MTGxze0f-z2cmkOS4?e=9b8DNM)
+ - [16. 1. 2026](https://lightcomp.sharepoint.com/:w:/s/Aron/IQAF_iGhKXC9Q5yAxUNJTpe_Aaew6Sito5E7Epr_p8m10Mk?e=LmLRhD)
  - [20. 2. 2026](https://lightcomp.sharepoint.com/:w:/s/Aron/IQBceUxHsg5GSK1j-KRdYC00AUl8baaT4MJoX985_82DYBY?e=BBrDJA)
  - [20. 3. 2026](https://lightcomp.sharepoint.com/:w:/s/Aron/IQBW0mSLM8mWToUvlwwCIUdvASWCh6BxrGp7tBKkTyVJfrk?e=USjuH7)
 
