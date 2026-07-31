@@ -8,9 +8,9 @@ Jednání komunity ARON se účastní zástupci [Odboru archivní správy a spis
  - [16. 1. 2026](https://lightcomp.sharepoint.com/:w:/s/Aron/IQAF_iGhKXC9Q5yAxUNJTpe_Aaew6Sito5E7Epr_p8m10Mk?e=LmLRhD)
  - [20. 2. 2026](https://lightcomp.sharepoint.com/:w:/s/Aron/IQBceUxHsg5GSK1j-KRdYC00AUl8baaT4MJoX985_82DYBY?e=BBrDJA)
  - [20. 3. 2026](https://lightcomp.sharepoint.com/:w:/s/Aron/IQBW0mSLM8mWToUvlwwCIUdvASWCh6BxrGp7tBKkTyVJfrk?e=USjuH7)
- - [17. 4. 2026](https://lightcomp.sharepoint.com/:w:/s/Aron/IQBlkfnLZp35QLc0gNoCbP_lAf4kOwUQlArhG7Z-s2ONpvU?e=35z6To)
- - [15. 5. 2026](https://lightcomp.sharepoint.com/:w:/s/Aron/IQB61sZWBHL3T7AkrGp5weKXASONEK1OhZxytLP4vWR-dAI?e=LYvfER)
- - [19. 6. 2026](https://lightcomp.sharepoint.com/:w:/s/Aron/IQD50hsVijMOSYCevS_ilQ1iAbEN21a4l22YFNeR7IIe3lk?e=1PTzjG)
+ - [17. 4. 2026](https://lightcomp.sharepoint.com/:w:/s/Aron/IQBlkfnLZp35QLc0gNoCbP_lAf4kOwUQlArhG7Z-s2ONpvU?e=ZFWxpF)
+ - [15. 5. 2026](https://lightcomp.sharepoint.com/:w:/s/Aron/IQB61sZWBHL3T7AkrGp5weKXASONEK1OhZxytLP4vWR-dAI)
+ - [19. 6. 2026](https://lightcomp.sharepoint.com/:w:/s/Aron/IQD50hsVijMOSYCevS_ilQ1iAbEN21a4l22YFNeR7IIe3lk)
  - [17. 7. 2026](https://lightcomp.sharepoint.com/:w:/s/Aron/IQASBnVhWs4xR7iAvkyLS9nKASVySB45LR1JX0lAk6KJxmo?e=hRp4nl)
 
 # 2025
