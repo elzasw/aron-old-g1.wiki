@@ -9,4 +9,4 @@ Archivy, kde je aplikace ARON nasazena **v produkčním prostředí**:
 
 Archivy, kde aktuálně probíhá **příprava nasazení** aplikace ARON:
 
- - [...]
+ - Masarykův ústav a Archiv AV ČR
